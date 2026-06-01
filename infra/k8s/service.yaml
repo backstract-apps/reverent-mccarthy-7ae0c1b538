@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reverent-mccarthy-7ae0c1b538-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: reverent-mccarthy-7ae0c1b538
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
